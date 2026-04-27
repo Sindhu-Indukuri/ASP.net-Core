@@ -1,0 +1,43 @@
+2026-04-25 12:11:01.906 +05:30 [INF] Now listening on: https://localhost:7071
+2026-04-25 12:11:02.033 +05:30 [INF] Now listening on: http://localhost:5241
+2026-04-25 12:11:02.195 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-25 12:11:02.200 +05:30 [INF] Hosting environment: Development
+2026-04-25 12:11:02.206 +05:30 [INF] Content root path: D:\Downloads\c#\Logging\Logging
+2026-04-25 12:13:21.039 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7071/api/Demo/-1 - application/json 61
+2026-04-25 12:13:21.298 +05:30 [INF] Executing endpoint 'Logging.Controllers.DemoController.CheckNumber (Logging)'
+2026-04-25 12:13:21.447 +05:30 [INF] Route matched with {action = "CheckNumber", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CheckNumber(Int32) on controller Logging.Controllers.DemoController (Logging).
+2026-04-25 12:13:21.498 +05:30 [INF] API called with number: -1
+2026-04-25 12:13:21.504 +05:30 [WRN] Negative number received: -1
+2026-04-25 12:13:21.530 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-04-25 12:13:21.555 +05:30 [INF] Executed action Logging.Controllers.DemoController.CheckNumber (Logging) in 83.5886ms
+2026-04-25 12:13:21.561 +05:30 [INF] Executed endpoint 'Logging.Controllers.DemoController.CheckNumber (Logging)'
+2026-04-25 12:13:21.571 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7071/api/Demo/-1 - 400 null text/plain; charset=utf-8 562.4584ms
+2026-04-25 12:13:45.145 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7071/api/Demo/-1 - application/json 61
+2026-04-25 12:13:45.163 +05:30 [INF] Executing endpoint 'Logging.Controllers.DemoController.CheckNumber (Logging)'
+2026-04-25 12:13:45.169 +05:30 [INF] Route matched with {action = "CheckNumber", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CheckNumber(Int32) on controller Logging.Controllers.DemoController (Logging).
+2026-04-25 12:13:45.179 +05:30 [INF] API called with number: -1
+2026-04-25 12:13:45.182 +05:30 [WRN] Negative number received: -1
+2026-04-25 12:13:45.187 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-04-25 12:13:45.194 +05:30 [INF] Executed action Logging.Controllers.DemoController.CheckNumber (Logging) in 15.8432ms
+2026-04-25 12:13:45.200 +05:30 [INF] Executed endpoint 'Logging.Controllers.DemoController.CheckNumber (Logging)'
+2026-04-25 12:13:45.205 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7071/api/Demo/-1 - 400 null text/plain; charset=utf-8 60.9755ms
+2026-04-25 12:14:00.427 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7071/api/Demo/10 - application/json 61
+2026-04-25 12:14:00.447 +05:30 [INF] Executing endpoint 'Logging.Controllers.DemoController.CheckNumber (Logging)'
+2026-04-25 12:14:00.453 +05:30 [INF] Route matched with {action = "CheckNumber", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CheckNumber(Int32) on controller Logging.Controllers.DemoController (Logging).
+2026-04-25 12:14:00.460 +05:30 [INF] API called with number: 10
+2026-04-25 12:14:00.464 +05:30 [INF] Division successful. Result: 10
+2026-04-25 12:14:00.468 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Int32'.
+2026-04-25 12:14:00.480 +05:30 [INF] Executed action Logging.Controllers.DemoController.CheckNumber (Logging) in 20.2884ms
+2026-04-25 12:14:00.485 +05:30 [INF] Executed endpoint 'Logging.Controllers.DemoController.CheckNumber (Logging)'
+2026-04-25 12:14:00.488 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7071/api/Demo/10 - 200 null application/json; charset=utf-8 61.6856ms
+2026-04-25 12:14:19.691 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7071/api/Demo/0 - application/json 61
+2026-04-25 12:14:19.704 +05:30 [INF] Executing endpoint 'Logging.Controllers.DemoController.CheckNumber (Logging)'
+2026-04-25 12:14:19.712 +05:30 [INF] Route matched with {action = "CheckNumber", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CheckNumber(Int32) on controller Logging.Controllers.DemoController (Logging).
+2026-04-25 12:14:19.720 +05:30 [INF] API called with number: 0
+2026-04-25 12:14:19.984 +05:30 [ERR] Error occurred while dividing with 0
+System.DivideByZeroException: Attempted to divide by zero.
+   at Logging.Controllers.DemoController.CheckNumber(Int32 num) in D:\Downloads\c#\Logging\Logging\Controllers\DemoController.cs:line 30
+2026-04-25 12:14:20.104 +05:30 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-04-25 12:14:20.110 +05:30 [INF] Executed action Logging.Controllers.DemoController.CheckNumber (Logging) in 390.3609ms
+2026-04-25 12:14:20.117 +05:30 [INF] Executed endpoint 'Logging.Controllers.DemoController.CheckNumber (Logging)'
+2026-04-25 12:14:20.121 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7071/api/Demo/0 - 500 null text/plain; charset=utf-8 430.4405ms

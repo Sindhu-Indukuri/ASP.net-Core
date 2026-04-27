@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "olG8Bu6580c=",
+  "success": true,
+  "projectFilePath": "D:\\Downloads\\c#\\ParseXML\\ParseXML\\ParseXML.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sindhu\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.6\\microsoft.aspnetcore.openapi.10.0.6.nupkg.sha512",
+    "C:\\Users\\sindhu\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

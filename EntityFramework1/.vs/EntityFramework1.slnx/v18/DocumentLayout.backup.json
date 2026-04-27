@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Downloads\\c#\\EntityFramework1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|d:\\downloads\\c#\\entityframework1\\entityframework1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|solutionrelative:entityframework1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|d:\\downloads\\c#\\entityframework1\\entityframework1\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|solutionrelative:entityframework1\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|d:\\downloads\\c#\\entityframework1\\entityframework1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|solutionrelative:entityframework1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|d:\\downloads\\c#\\entityframework1\\entityframework1\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|solutionrelative:entityframework1\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|d:\\downloads\\c#\\entityframework1\\entityframework1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|solutionrelative:entityframework1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|d:\\downloads\\c#\\entityframework1\\entityframework1\\entityframework1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|solutionrelative:entityframework1\\entityframework1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|d:\\downloads\\c#\\entityframework1\\entityframework1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|solutionrelative:entityframework1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|d:\\downloads\\c#\\entityframework1\\entityframework1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|solutionrelative:entityframework1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|d:\\downloads\\c#\\entityframework1\\entityframework1\\entityframework1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|solutionrelative:entityframework1\\entityframework1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|d:\\downloads\\c#\\entityframework1\\entityframework1\\migrations\\20260421154410_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2756C9A-8F89-1970-8D27-56ACFDE46460}|EntityFramework1\\EntityFramework1.csproj|solutionrelative:entityframework1\\migrations\\20260421154410_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EntityFramework1\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EntityFramework1\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:53:14.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EntityFramework1\\Models\\Employee.cs",
+              "ToolTip": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Models\\Employee.cs",
+              "RelativeToolTip": "EntityFramework1\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:53:00.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EntityFramework1\\Services\\EmployeeService.cs",
+              "ToolTip": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "EntityFramework1\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:00:26.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EntityFramework1\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EntityFramework1\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:00:03.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EntityFramework1\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EntityFramework1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-21T16:02:14.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EntityFramework1",
+              "DocumentMoniker": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\EntityFramework1.csproj",
+              "RelativeDocumentMoniker": "EntityFramework1\\EntityFramework1.csproj",
+              "ToolTip": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\EntityFramework1.csproj",
+              "RelativeToolTip": "EntityFramework1\\EntityFramework1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-21T16:02:06.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260421154410_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Migrations\\20260421154410_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EntityFramework1\\Migrations\\20260421154410_InitialCreate.cs",
+              "ToolTip": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Migrations\\20260421154410_InitialCreate.cs",
+              "RelativeToolTip": "EntityFramework1\\Migrations\\20260421154410_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T15:44:11.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\appsettings.json",
+              "RelativeDocumentMoniker": "EntityFramework1\\appsettings.json",
+              "ToolTip": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\appsettings.json",
+              "RelativeToolTip": "EntityFramework1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-21T10:37:57.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Program.cs",
+              "RelativeDocumentMoniker": "EntityFramework1\\Program.cs",
+              "ToolTip": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\Program.cs",
+              "RelativeToolTip": "EntityFramework1\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvyMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T14:41:55.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EntityFramework1.http",
+              "DocumentMoniker": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\EntityFramework1.http",
+              "RelativeDocumentMoniker": "EntityFramework1\\EntityFramework1.http",
+              "ToolTip": "D:\\Downloads\\c#\\EntityFramework1\\EntityFramework1\\EntityFramework1.http",
+              "RelativeToolTip": "EntityFramework1\\EntityFramework1.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-21T10:38:01.599Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

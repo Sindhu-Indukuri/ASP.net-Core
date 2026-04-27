@@ -1,0 +1,7 @@
+D:\Downloads\c#\EmployeeApp\EmployeeApp\obj\Release\net8.0\PubTmp\Out\EmployeeApp.exe
+D:\Downloads\c#\EmployeeApp\EmployeeApp\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+D:\Downloads\c#\EmployeeApp\EmployeeApp\obj\Release\net8.0\PubTmp\Out\appsettings.json
+D:\Downloads\c#\EmployeeApp\EmployeeApp\obj\Release\net8.0\PubTmp\Out\EmployeeApp.dll
+D:\Downloads\c#\EmployeeApp\EmployeeApp\obj\Release\net8.0\PubTmp\Out\EmployeeApp.deps.json
+D:\Downloads\c#\EmployeeApp\EmployeeApp\obj\Release\net8.0\PubTmp\Out\EmployeeApp.runtimeconfig.json
+D:\Downloads\c#\EmployeeApp\EmployeeApp\obj\Release\net8.0\PubTmp\Out\EmployeeApp.pdb

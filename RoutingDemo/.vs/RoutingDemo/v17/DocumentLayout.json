@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Downloads\\c#\\RoutingDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|d:\\downloads\\c#\\routingdemo\\routingdemo\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|solutionrelative:routingdemo\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|d:\\downloads\\c#\\routingdemo\\routingdemo\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|solutionrelative:routingdemo\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|d:\\downloads\\c#\\routingdemo\\routingdemo\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|solutionrelative:routingdemo\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|d:\\downloads\\c#\\routingdemo\\routingdemo\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|solutionrelative:routingdemo\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|d:\\downloads\\c#\\routingdemo\\routingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|solutionrelative:routingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|d:\\downloads\\c#\\routingdemo\\routingdemo\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|solutionrelative:routingdemo\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|d:\\downloads\\c#\\routingdemo\\routingdemo\\views\\student\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|solutionrelative:routingdemo\\views\\student\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|d:\\downloads\\c#\\routingdemo\\routingdemo\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB620E20-BF70-42BE-9435-8D783293C560}|RoutingDemo\\RoutingDemo.csproj|solutionrelative:routingdemo\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "RoutingDemo\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "RoutingDemo\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T10:35:04.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "RoutingDemo\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "RoutingDemo\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwC4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T09:44:16.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "RoutingDemo\\Views\\Student\\Details.cshtml",
+              "ToolTip": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "RoutingDemo\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T09:33:38.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Views\\Student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "RoutingDemo\\Views\\Student\\Edit.cshtml",
+              "ToolTip": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Views\\Student\\Edit.cshtml",
+              "RelativeToolTip": "RoutingDemo\\Views\\Student\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T09:33:28.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Program.cs",
+              "RelativeDocumentMoniker": "RoutingDemo\\Program.cs",
+              "ToolTip": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Program.cs",
+              "RelativeToolTip": "RoutingDemo\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T09:32:12.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Views\\Student\\index.cshtml",
+              "RelativeDocumentMoniker": "RoutingDemo\\Views\\Student\\index.cshtml",
+              "ToolTip": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Views\\Student\\index.cshtml",
+              "RelativeToolTip": "RoutingDemo\\Views\\Student\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T09:33:04.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Views\\Student\\Add.cshtml",
+              "RelativeDocumentMoniker": "RoutingDemo\\Views\\Student\\Add.cshtml",
+              "ToolTip": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Views\\Student\\Add.cshtml",
+              "RelativeToolTip": "RoutingDemo\\Views\\Student\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T09:33:14.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "RoutingDemo\\Models\\Student.cs",
+              "ToolTip": "D:\\Downloads\\c#\\RoutingDemo\\RoutingDemo\\Models\\Student.cs",
+              "RelativeToolTip": "RoutingDemo\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T09:29:49.8Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

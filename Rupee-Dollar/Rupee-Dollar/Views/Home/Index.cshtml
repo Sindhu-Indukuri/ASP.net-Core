@@ -1,0 +1,14 @@
+﻿
+<h2>USD to INR Converter</h2>
+
+<form method="post">
+    <label>Enter USD:</label>
+    <input type="number" step="0.01" name="USD" value="@Model.USD" />
+
+    <button type="submit">Convert</button>
+</form>
+
+@if (Model.INR > 0)
+{
+    <h3>INR: ₹@Model.INR</h3>
+}

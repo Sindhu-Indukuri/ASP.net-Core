@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Downloads\\c#\\Middle_ware\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{009530EB-F350-41A6-A251-76567B60565C}|Middle_ware\\Middle_ware.csproj|d:\\downloads\\c#\\middle_ware\\middle_ware\\middle\\loggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{009530EB-F350-41A6-A251-76567B60565C}|Middle_ware\\Middle_ware.csproj|solutionrelative:middle_ware\\middle\\loggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009530EB-F350-41A6-A251-76567B60565C}|Middle_ware\\Middle_ware.csproj|d:\\downloads\\c#\\middle_ware\\middle_ware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{009530EB-F350-41A6-A251-76567B60565C}|Middle_ware\\Middle_ware.csproj|solutionrelative:middle_ware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009530EB-F350-41A6-A251-76567B60565C}|Middle_ware\\Middle_ware.csproj|d:\\downloads\\c#\\middle_ware\\middle_ware\\middle\\auhmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{009530EB-F350-41A6-A251-76567B60565C}|Middle_ware\\Middle_ware.csproj|solutionrelative:middle_ware\\middle\\auhmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009530EB-F350-41A6-A251-76567B60565C}|Middle_ware\\Middle_ware.csproj|d:\\downloads\\c#\\middle_ware\\middle_ware\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{009530EB-F350-41A6-A251-76567B60565C}|Middle_ware\\Middle_ware.csproj|solutionrelative:middle_ware\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009530EB-F350-41A6-A251-76567B60565C}|Middle_ware\\Middle_ware.csproj|d:\\downloads\\c#\\middle_ware\\middle_ware\\middleware||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{009530EB-F350-41A6-A251-76567B60565C}|Middle_ware\\Middle_ware.csproj|solutionrelative:middle_ware\\middleware||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoggingMiddleware.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Middle_ware\\Middle_ware\\Middle\\LoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "Middle_ware\\Middle\\LoggingMiddleware.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Middle_ware\\Middle_ware\\Middle\\LoggingMiddleware.cs",
+              "RelativeToolTip": "Middle_ware\\Middle\\LoggingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T09:59:59.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuhMiddleware.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Middle_ware\\Middle_ware\\Middle\\AuhMiddleware.cs",
+              "RelativeDocumentMoniker": "Middle_ware\\Middle\\AuhMiddleware.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Middle_ware\\Middle_ware\\Middle\\AuhMiddleware.cs",
+              "RelativeToolTip": "Middle_ware\\Middle\\AuhMiddleware.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:17:37.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Middle_ware\\Middle_ware\\Program.cs",
+              "RelativeDocumentMoniker": "Middle_ware\\Program.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Middle_ware\\Middle_ware\\Program.cs",
+              "RelativeToolTip": "Middle_ware\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T09:54:12.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Middle_ware\\Middle_ware\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Middle_ware\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Middle_ware\\Middle_ware\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Middle_ware\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T09:53:53.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Middleware",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Middle_ware\\Middle_ware\\Middleware",
+              "RelativeDocumentMoniker": "Middle_ware\\Middleware",
+              "ToolTip": "D:\\Downloads\\c#\\Middle_ware\\Middle_ware\\Middleware",
+              "RelativeToolTip": "Middle_ware\\Middleware",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-15T09:59:06.268Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

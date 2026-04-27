@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Downloads\\c#\\Logging\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F53268B-64F9-039B-D8EC-45C529A3A1F9}|Logging\\Logging.csproj|d:\\downloads\\c#\\logging\\logging\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F53268B-64F9-039B-D8EC-45C529A3A1F9}|Logging\\Logging.csproj|solutionrelative:logging\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F53268B-64F9-039B-D8EC-45C529A3A1F9}|Logging\\Logging.csproj|d:\\downloads\\c#\\logging\\logging\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F53268B-64F9-039B-D8EC-45C529A3A1F9}|Logging\\Logging.csproj|solutionrelative:logging\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Logging\\Logging\\Program.cs",
+              "RelativeDocumentMoniker": "Logging\\Program.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Logging\\Logging\\Program.cs",
+              "RelativeToolTip": "Logging\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T06:24:03.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DemoController.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Logging\\Logging\\Controllers\\DemoController.cs",
+              "RelativeDocumentMoniker": "Logging\\Controllers\\DemoController.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Logging\\Logging\\Controllers\\DemoController.cs",
+              "RelativeToolTip": "Logging\\Controllers\\DemoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T11:20:09.751Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

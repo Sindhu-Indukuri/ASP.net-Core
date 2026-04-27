@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Downloads\\c#\\Filters\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|d:\\downloads\\c#\\filters\\filters\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|solutionrelative:filters\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|d:\\downloads\\c#\\filters\\filters\\filter\\globalexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|solutionrelative:filters\\filter\\globalexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|d:\\downloads\\c#\\filters\\filters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|solutionrelative:filters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|d:\\downloads\\c#\\filters\\filters\\filter\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|solutionrelative:filters\\filter\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|d:\\downloads\\c#\\filters\\filters\\filter\\fakeauthfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|solutionrelative:filters\\filter\\fakeauthfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|d:\\downloads\\c#\\filters\\filters\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7FA68B1-C082-4579-8999-DB620A88805D}|Filters\\Filters.csproj|solutionrelative:filters\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoggingFilter.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Filters\\Filters\\Filter\\LoggingFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\Filter\\LoggingFilter.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Filters\\Filters\\Filter\\LoggingFilter.cs",
+              "RelativeToolTip": "Filters\\Filter\\LoggingFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:44:23.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Filters\\Filters\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Filters\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Filters\\Filters\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Filters\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T16:06:13.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GlobalExceptionFilter.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Filters\\Filters\\Filter\\GlobalExceptionFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\Filter\\GlobalExceptionFilter.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Filters\\Filters\\Filter\\GlobalExceptionFilter.cs",
+              "RelativeToolTip": "Filters\\Filter\\GlobalExceptionFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:58:41.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Filters\\Filters\\Program.cs",
+              "RelativeDocumentMoniker": "Filters\\Program.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Filters\\Filters\\Program.cs",
+              "RelativeToolTip": "Filters\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T16:03:48.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FakeAuthFilter.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Filters\\Filters\\Filter\\FakeAuthFilter.cs",
+              "RelativeDocumentMoniker": "Filters\\Filter\\FakeAuthFilter.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Filters\\Filters\\Filter\\FakeAuthFilter.cs",
+              "RelativeToolTip": "Filters\\Filter\\FakeAuthFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:46:11.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Downloads\\c#\\Filters\\Filters\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Filters\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Downloads\\c#\\Filters\\Filters\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Filters\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:30:18.333Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

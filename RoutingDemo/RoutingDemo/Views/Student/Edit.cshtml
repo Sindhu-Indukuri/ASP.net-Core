@@ -1,0 +1,11 @@
+﻿@model Student
+
+<h2>Edit Student</h2>
+
+<form method="post" action="/students/edit/@Model.Id">
+    Name: <input type="text" name="Name" value="@Model.Name" /><br /><br />
+    Age: <input type="number" name="Age" value="@Model.Age" /><br /><br />
+    <button type="submit">Update</button>
+</form>
+
+<a href="/students">Back</a>

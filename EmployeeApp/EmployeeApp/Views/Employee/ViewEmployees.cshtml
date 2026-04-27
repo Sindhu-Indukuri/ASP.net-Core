@@ -1,0 +1,12 @@
+﻿@model List<Employee>
+
+<h2>Employees</h2>
+
+@foreach (var emp in Model)
+{
+    <p>@emp.Id - @emp.Name - @emp.Department</p>
+}
+
+<br />
+
+<a href="/Employee">Back</a>
